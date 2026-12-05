@@ -12117,7 +12117,7 @@ dependencies = [
 [[package]]
 name = "rustfs-gateway"
 version = "0.70.0"
-source = "git+https://github.com/rustfs/gateway.git?rev=aa083268254b8d0899d674116679d24973da8fe2#aa083268254b8d0899d674116679d24973da8fe2"
+source = "git+https://github.com/rustfs/gateway.git?rev=3a6d6714af373ce8f033e9d47625cbce5b997594#3a6d6714af373ce8f033e9d47625cbce5b997594"
 dependencies = [
  "arc-swap",
  "bytes",
@@ -12137,7 +12137,6 @@ dependencies = [
  "rustfs-gateway-stream",
  "rustfs-gateway-types",
  "rustfs-gateway-xml",
- "sha2 0.11.3",
  "tokio",
  "tower",
  "tracing",
@@ -12164,7 +12163,7 @@ dependencies = [
 [[package]]
 name = "rustfs-gateway-core"
 version = "0.67.0"
-source = "git+https://github.com/rustfs/gateway.git?rev=aa083268254b8d0899d674116679d24973da8fe2#aa083268254b8d0899d674116679d24973da8fe2"
+source = "git+https://github.com/rustfs/gateway.git?rev=3a6d6714af373ce8f033e9d47625cbce5b997594#3a6d6714af373ce8f033e9d47625cbce5b997594"
 dependencies = [
  "bytes",
  "futures-core",
@@ -12185,7 +12184,7 @@ dependencies = [
 [[package]]
 name = "rustfs-gateway-corpus"
 version = "0.2.0"
-source = "git+https://github.com/rustfs/gateway.git?rev=aa083268254b8d0899d674116679d24973da8fe2#aa083268254b8d0899d674116679d24973da8fe2"
+source = "git+https://github.com/rustfs/gateway.git?rev=3a6d6714af373ce8f033e9d47625cbce5b997594#3a6d6714af373ce8f033e9d47625cbce5b997594"
 dependencies = [
  "serde",
  "serde_json",
@@ -12195,7 +12194,7 @@ dependencies = [
 [[package]]
 name = "rustfs-gateway-corpus-recorder"
 version = "0.1.0"
-source = "git+https://github.com/rustfs/gateway.git?rev=aa083268254b8d0899d674116679d24973da8fe2#aa083268254b8d0899d674116679d24973da8fe2"
+source = "git+https://github.com/rustfs/gateway.git?rev=3a6d6714af373ce8f033e9d47625cbce5b997594#3a6d6714af373ce8f033e9d47625cbce5b997594"
 dependencies = [
  "bytes",
  "http 1.6.0",
@@ -12210,7 +12209,7 @@ dependencies = [
 [[package]]
 name = "rustfs-gateway-dialect-rustfs-admin"
 version = "0.15.0"
-source = "git+https://github.com/rustfs/gateway.git?rev=aa083268254b8d0899d674116679d24973da8fe2#aa083268254b8d0899d674116679d24973da8fe2"
+source = "git+https://github.com/rustfs/gateway.git?rev=3a6d6714af373ce8f033e9d47625cbce5b997594#3a6d6714af373ce8f033e9d47625cbce5b997594"
 dependencies = [
  "bytes",
  "form_urlencoded",
@@ -12224,8 +12223,9 @@ dependencies = [
 [[package]]
 name = "rustfs-gateway-http"
 version = "0.1.4"
-source = "git+https://github.com/rustfs/gateway.git?rev=aa083268254b8d0899d674116679d24973da8fe2#aa083268254b8d0899d674116679d24973da8fe2"
+source = "git+https://github.com/rustfs/gateway.git?rev=3a6d6714af373ce8f033e9d47625cbce5b997594#3a6d6714af373ce8f033e9d47625cbce5b997594"
 dependencies = [
+ "aws-lc-rs",
  "hmac 0.13.0",
  "http 1.6.0",
  "httparse",
@@ -12234,6 +12234,7 @@ dependencies = [
  "phf 0.14.0",
  "rustfs-gateway-stream",
  "rustfs-gateway-types",
+ "sha1 0.11.0",
  "sha2 0.11.3",
  "smallvec",
  "subtle",
@@ -12243,7 +12244,7 @@ dependencies = [
 [[package]]
 name = "rustfs-gateway-macros"
 version = "0.1.4"
-source = "git+https://github.com/rustfs/gateway.git?rev=aa083268254b8d0899d674116679d24973da8fe2#aa083268254b8d0899d674116679d24973da8fe2"
+source = "git+https://github.com/rustfs/gateway.git?rev=3a6d6714af373ce8f033e9d47625cbce5b997594#3a6d6714af373ce8f033e9d47625cbce5b997594"
 dependencies = [
  "proc-macro2",
  "quote",
@@ -12253,14 +12254,10 @@ dependencies = [
 [[package]]
 name = "rustfs-gateway-sig"
 version = "0.18.0"
-source = "git+https://github.com/rustfs/gateway.git?rev=aa083268254b8d0899d674116679d24973da8fe2#aa083268254b8d0899d674116679d24973da8fe2"
+source = "git+https://github.com/rustfs/gateway.git?rev=3a6d6714af373ce8f033e9d47625cbce5b997594#3a6d6714af373ce8f033e9d47625cbce5b997594"
 dependencies = [
- "hmac 0.13.0",
  "http 1.6.0",
- "p256",
  "rustfs-gateway-http",
- "sha1 0.11.0",
- "sha2 0.11.3",
  "smallvec",
  "subtle",
  "zeroize",
@@ -12269,7 +12266,7 @@ dependencies = [
 [[package]]
 name = "rustfs-gateway-stream"
 version = "0.2.0"
-source = "git+https://github.com/rustfs/gateway.git?rev=aa083268254b8d0899d674116679d24973da8fe2#aa083268254b8d0899d674116679d24973da8fe2"
+source = "git+https://github.com/rustfs/gateway.git?rev=3a6d6714af373ce8f033e9d47625cbce5b997594#3a6d6714af373ce8f033e9d47625cbce5b997594"
 dependencies = [
  "bitflags 2.13.2",
  "bytes",
@@ -12280,7 +12277,7 @@ dependencies = [
 [[package]]
 name = "rustfs-gateway-types"
 version = "0.44.0+aws.2026-10-02"
-source = "git+https://github.com/rustfs/gateway.git?rev=aa083268254b8d0899d674116679d24973da8fe2#aa083268254b8d0899d674116679d24973da8fe2"
+source = "git+https://github.com/rustfs/gateway.git?rev=3a6d6714af373ce8f033e9d47625cbce5b997594#3a6d6714af373ce8f033e9d47625cbce5b997594"
 dependencies = [
  "bytes",
  "crc-fast",
@@ -12302,7 +12299,7 @@ dependencies = [
 [[package]]
 name = "rustfs-gateway-xml"
 version = "0.4.0"
-source = "git+https://github.com/rustfs/gateway.git?rev=aa083268254b8d0899d674116679d24973da8fe2#aa083268254b8d0899d674116679d24973da8fe2"
+source = "git+https://github.com/rustfs/gateway.git?rev=3a6d6714af373ce8f033e9d47625cbce5b997594#3a6d6714af373ce8f033e9d47625cbce5b997594"
 dependencies = [
  "quick-xml 0.41.0",
 ]
